@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = 'coc-036ce22a17dcaa47';
+const CACHE_VERSION = 'coc-e6b5761f6d28bb9d';
 /** @type {string} */
 const CACHE_PREFIX = 'City of Conseque-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
